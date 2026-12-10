@@ -166,9 +166,6 @@ summary { cursor: pointer; font-weight: 600; }
 .track-art { color: var(--navy); }
 .track-art svg { display: block; width: 100%; stroke: currentColor; stroke-width: 1.4; }
 .track-mark { stroke-width: 4; }
-.performance-metrics { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; padding-block: 20px; margin: 24px 0; border-block: 1px solid var(--rule); }
-.performance-metrics dt { color: var(--muted); font-size: .85rem; }
-.performance-metrics dd { margin: 2px 0 0; font-size: clamp(1.7rem,4vw,2.6rem); font-weight: 500; letter-spacing: -.04em; }
 .weekly-header p { font-size: .875rem; margin-bottom: 12px; }
 .training-week { list-style: none; display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); gap: 7px; margin: 0; padding: 0; }
 .training-week li { padding: 12px 8px; background: var(--surface); border-radius: 4px; }
@@ -194,7 +191,7 @@ summary { cursor: pointer; font-weight: 600; }
 .section-icon { display: block; width: 30px; height: 30px; flex: 0 0 30px; }
 .photography { padding-block: clamp(25px,4vw,42px); }
 .photography-content { padding-top: 18px; }
-.performance-metrics dd, .brand, h1, h2, h3 { color: var(--navy); }
+.brand, h1, h2, h3 { color: var(--navy); }
 @media (max-width: 510px) {
  .dropdown-label { gap: 10px; }
  .section-icon { width: 25px; height: 25px; flex-basis: 25px; }
