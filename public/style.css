@@ -216,3 +216,6 @@ summary { cursor: pointer; font-weight: 600; }
 .cycle-node rect { fill: var(--surface); stroke: var(--rule); }
 .compact-running .running-footnote { font-size: .85rem; margin-top: 14px; }
 @media(max-width:600px) { .running-visuals { grid-template-columns: 1fr; } }
+
+.hero { grid-template-columns: minmax(0,1fr); }
+.hero .lede { max-width: 70ch; }
