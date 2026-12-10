@@ -148,3 +148,22 @@ summary { cursor: pointer; font-weight: 600; }
   background: var(--paper);
 }
 .photo-intro { margin-top: 8px; color: var(--muted); }
+
+.studio > div { grid-column: 1 / -1; max-width: 74ch; }
+.studio > div p + p { margin-top: 12px; }
+.running {
+  border-top: 1px solid var(--rule);
+  padding-block: clamp(32px, 5vw, 54px);
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(180px, 1fr);
+  align-items: center;
+  gap: 24px 48px;
+}
+.running-copy p { color: var(--muted); margin-top: 16px; }
+.track-art { color: var(--navy); }
+.track-art svg { display: block; width: 100%; stroke: currentColor; stroke-width: 1.4; }
+.track-mark { stroke-width: 4; }
+@media (max-width: 600px) {
+  .running { grid-template-columns: 1fr; }
+  .track-art { width: min(100%, 280px); }
+}
